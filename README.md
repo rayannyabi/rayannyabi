@@ -75,7 +75,7 @@ Hors écran : basket 🏀, musculation 🏋️, et montage / optimisation de PC 
 
 ### 📫 On se parle ?
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ab8137?style=for-the-badge&logo=githubpages&logoColor=white)](https://tueurll.github.io/Portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ab8137?style=for-the-badge&logo=githubpages&logoColor=white)](https://rayannyabi.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rayan-nyabi-1399a43a5)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rayanpro.nyabi@gmail.com)
 
